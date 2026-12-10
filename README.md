@@ -5,7 +5,7 @@
 
 I'm a final-year MCA student at **MNNIT Allahabad** with a keen interest in software development and problem-solving. I enjoy building **full-stack applications**, developing **real-time systems**, and exploring modern AI technologies like **RAG**.
 
-I have a strong foundation in **Data Structures and Algorithms (DSA)**, with **1,000+ coding problems solved** across various platforms. I'm passionate about learning new technologies, improving my technical skills, and building practical software solutions.
+I have a good understanding of data structures and algorithms, with 1,000+ coding problems solved across various platforms. I'm always eager to learn new technologies and sharpen my problem-solving skills.
 
 - 🤝 Open to open-source contributions and collaborative development.
 - 💼 Open to internships and full-time opportunities.
