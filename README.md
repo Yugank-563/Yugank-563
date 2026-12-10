@@ -1,53 +1,71 @@
-# Hi! I'm Yugank Kushwaha 👋
 
-### 🚀 About Me
-- 🌐 Check out my **[Portfolio](https://ykk-portfolio.netlify.app/)**
-- 🎓 MCA Student at **Motilal Nehru National Institute of Technology (MNNIT) Allahabad**
-- 💻 Full Stack Developer passionate about building scalable web applications
-- 🌱 Exploring Backend Development, and modern web technologies
-- 🤝 Open to Open Source collaboration and team-based development.
+# Hi, I'm Yugank 👋
 
-### 🛠️ Skills:
-- 💻 **Languages :** C, C++, JavaScript
-- 🎨 **Frontend :** HTML, CSS, React.js, Tailwind CSS
-- ⚙️ **Backend :** Node.js, Express.js, Socket.IO
-- 🗄️ **Databases :** MongoDB, MySQL, Redis
-- 🛠️ **Tools & Platforms :** Git, GitHub, Postman, VS Code, Linux (Ubuntu)
+## 🚀 About Me
 
+I'm a final-year MCA student at **MNNIT Allahabad** with a keen interest in software development and problem-solving. I enjoy building **full-stack applications**, developing **real-time systems**, and exploring modern AI technologies like **RAG**.
 
-## 🏆 Featured Project: Coduelo
+I have a strong foundation in **Data Structures and Algorithms (DSA)**, with **1,000+ coding problems solved** across various platforms. I'm passionate about learning new technologies, improving my technical skills, and building practical software solutions.
 
-### ⚔️ [Coduelo](https://github.com/Yugank-563/Real-Time-Coding-Duels) | [Live Demo](https://coduelo.vercel.app/)
+- 🤝 Open to open-source contributions and collaborative development.
+- 💼 Open to internships and full-time opportunities.
+- 🌐 Visit my **[Portfolio](https://ykk-portfolio.netlify.app/)**.
+---
 
-A **real-time 1v1 competitive coding platform** built for speed, precision, and high-stakes problem solving.
+## 🛠️ Technical Skills
 
-- ⚡ **Real-Time 1v1 Duels:** Powered by Socket.io with live matchmaking and instant winner detection.
-- 🎯 **Multiple Battle Modes:** Random Duels, Private Room Invites, Topic Duels, and Timed Sprints.
-- 🏗️ **Distributed Microservices:** 4 independent services communicating via Redis Pub/Sub & BullMQ.
-- 💻 **Async Execution Pipeline:** Compiles and evaluates submissions against hidden test cases.
-- 🏆 **Rankings & Analytics:** Rating-based leaderboards, match history, and detailed player profiles.
+- 💻 **Languages:** C++, Python, SQL, JavaScript, C
+- 🎨 **Frontend:** React.js, HTML, CSS, Tailwind CSS
+- ⚙️ **Backend:** Node.js, Express.js, Socket.IO, REST APIs, JWT, BullMQ
+- 🗄️ **Databases & Caching:** MongoDB, MySQL, Redis
+- 🤖 **Generative AI:** Retrieval-Augmented Generation (RAG)
+- 🛠️ **Tools & Platforms:** Git, GitHub, Postman
+- 🖥️ **Environments:** Linux (Ubuntu), Windows
+---
+
+## 📚 Computer Science Fundamentals
+
+- Data Structures & Algorithms (DSA)
+- Object-Oriented Programming (OOP)
+- Database Management Systems (DBMS)
+- Operating Systems (OS)
+- Computer Networks (CN)
+- System Design
 
 ---
 
-### 📈 Coding Profiles:
+## 📈 Coding Profiles
+
 <p align="left">
-<a href="https://leetcode.com/u/yugank_kushwaha/" target="blank"><img align="center" src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black" alt="LeetCode" /></a>
-<a href="https://codolio.com/profile/ykushwaha" target="blank"><img align="center" src="https://img.shields.io/badge/-Codolio-3B82F6?style=for-the-badge&logo=codolio&logoColor=white" alt="Codolio" /></a>
+<a href="https://leetcode.com/u/yugank_kushwaha/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+<a href="https://codeforces.com/profile/yugank0563">
+<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+</a>
+<a href="https://www.codechef.com/users/yugankkushwaha">
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+</a>
+<a href="https://codolio.com/profile/ykushwaha">
+<img src="https://img.shields.io/badge/Codolio-3B82F6?style=for-the-badge&logoColor=white" alt="Codolio"/>
+</a>
 </p>
 
-### 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Yugank-563&theme=tokyonight" alt="Yugank's Stats" />
-</p>
+---
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yugank-563&theme=tokyonight" alt="Yugank's Streak" />
-</p>
+## 🤝 Connect with Me
 
-
-### 🤝 Connect with Me:
 <p align="left">
-<a href="https://www.linkedin.com/in/yugank0563/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/Yugank-563" target="blank"><img align="center" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="mailto:yugankkushwaha@gmail.com" target="blank"><img align="center" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/yugank0563/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:yugank0563@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Yugank-563&label=Profile%20Views&color=6366f1&style=flat-square" alt="Profile Views"/>
 </p>
